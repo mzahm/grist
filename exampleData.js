@@ -44,6 +44,23 @@ const exampleData = {
     },
   ],
 
+  Unites_devis: [
+    {
+      Description: 'Prestation chouette',
+      Prix: 35,
+      Quantite: 3,
+      Unite: "fun",
+      Total: 105,
+    },
+    {
+      Description: 'Prestation incroyable',
+      Prix: 30,
+      Quantite: 17,
+      Unite: "joie",
+      Total: 510,
+    },
+  ],
+
   TotalHT: 615,
   TVA: 12,
   Total: 627,
